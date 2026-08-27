@@ -8,7 +8,7 @@ use Illuminate\Database\Eloquent\Model;
 class StudentModel extends Model
 {
     use HasFactory;
-    protected $tabe ='student';
+    protected $table ='student';
     protected $fillable =[
         'name',
         'gender',
